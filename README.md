@@ -4,6 +4,8 @@ Une petite barre Windows pour jouer plusieurs comptes Dofus et passer de l'un à
 
 **[Télécharger Dofus Focus 2.1](../../raw/main/DofusFocus-2.1.zip)** (Windows 10 ou 11, rien à installer)
 
+**Sur Mac :** [version d'essai et installation](mac/README.md)
+
 ## Installation
 
 1. Télécharge le zip, puis fais un clic droit > **Extraire tout**.
